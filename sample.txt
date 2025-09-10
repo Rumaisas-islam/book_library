@@ -1,0 +1,8 @@
+Title: The Pragmatic Programmer
+Author: Andrew Hunt
+Year: 1999
+---------------------------
+Title: Clean Code
+Author: Robert C. Martin
+Year: 2008
+---------------------------
